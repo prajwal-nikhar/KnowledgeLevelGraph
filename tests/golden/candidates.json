@@ -1,0 +1,738 @@
+{
+  "unverified_candidate_entities": [
+    {
+      "canonical_name": "ARM Cortex-M4 MCU",
+      "entity_type": "Microcontroller",
+      "aliases": [],
+      "source_document": "BOM_4077H02V00_4079H02V02",
+      "source_chunk": "a9340178-1aad-b3a6-c1cc-b45ce6497c24",
+      "unverified": true
+    },
+    {
+      "canonical_name": "Main microcontroller",
+      "entity_type": "Microcontroller",
+      "aliases": [],
+      "source_document": "CR120",
+      "source_chunk": "3d06ed00-bd40-6d6b-ad00-72aa30d37826",
+      "unverified": true
+    },
+    {
+      "canonical_name": "Kbit Serial I2C Bus EEPROM",
+      "entity_type": "Memory",
+      "aliases": [],
+      "source_document": "BOM_4077H02V00_4079H02V02",
+      "source_chunk": "a9340178-1aad-b3a6-c1cc-b45ce6497c24",
+      "unverified": true
+    },
+    {
+      "canonical_name": "V Flash Memory",
+      "entity_type": "Memory",
+      "aliases": [
+        "Flash Memory"
+      ],
+      "source_document": "BOM_4077H02V00_4079H02V02",
+      "source_chunk": "a9340178-1aad-b3a6-c1cc-b45ce6497c24",
+      "unverified": true
+    },
+    {
+      "canonical_name": "CapSense Express Controller",
+      "entity_type": "Component",
+      "aliases": [],
+      "source_document": "BOM_4077H02V00_4079H02V02",
+      "source_chunk": "a9340178-1aad-b3a6-c1cc-b45ce6497c24",
+      "unverified": true
+    },
+    {
+      "canonical_name": "It",
+      "entity_type": "Component",
+      "aliases": [],
+      "source_document": "CR120",
+      "source_chunk": "60f912d3-7a50-6917-3223-de4176d15626",
+      "unverified": true
+    },
+    {
+      "canonical_name": "Temperature Sensor",
+      "entity_type": "Sensor",
+      "aliases": [
+        "VCC Temperature Sensor"
+      ],
+      "source_document": "BOM_4077H02V00_4079H02V02",
+      "source_chunk": "a9340178-1aad-b3a6-c1cc-b45ce6497c24",
+      "unverified": true
+    },
+    {
+      "canonical_name": "JUPX CR120 STM32 W/O SENSOR",
+      "entity_type": "Sensor",
+      "aliases": [
+        "CR120",
+        "STM32",
+        "CR120 board",
+        "CR120 is a control unit",
+        "HMI",
+        "CR120 controller",
+        "STM32 controller",
+        "CR120 product"
+      ],
+      "source_document": "8638904079 H02V02 Sch 4079H02V02",
+      "source_chunk": "5dc36f75-7680-fbf1-0284-50a06efb61a1",
+      "unverified": true
+    },
+    {
+      "canonical_name": "Small Signal",
+      "entity_type": "CANSignal",
+      "aliases": [],
+      "source_document": "BOM_4077H02V00_4079H02V02",
+      "source_chunk": "fb587d48-e66a-9bb8-e612-75d3ade3aa04",
+      "unverified": true
+    },
+    {
+      "canonical_name": "Hardware NSS Signal",
+      "entity_type": "CANSignal",
+      "aliases": [],
+      "source_document": "Cr120 L562D200326",
+      "source_chunk": "73de9d15-aa90-94b9-335b-2d0cc4da0b57",
+      "unverified": true
+    },
+    {
+      "canonical_name": "Adjustable Precision Shunt Regulator",
+      "entity_type": "PowerSupply",
+      "aliases": [],
+      "source_document": "BOM_4077H02V00_4079H02V02",
+      "source_chunk": "fb587d48-e66a-9bb8-e612-75d3ade3aa04",
+      "unverified": true
+    },
+    {
+      "canonical_name": "EMS Power Supply",
+      "entity_type": "PowerSupply",
+      "aliases": [],
+      "source_document": "8638904079 H02V02 Sch 4079H02V02",
+      "source_chunk": "4b90ef85-52c7-fb34-8b8a-c8f6a5aa9013",
+      "unverified": true
+    },
+    {
+      "canonical_name": "RT800",
+      "entity_type": "Entity",
+      "aliases": [],
+      "source_document": "BOM_4077H02V00_4079H02V02",
+      "source_chunk": "a9340178-1aad-b3a6-c1cc-b45ce6497c24",
+      "unverified": true
+    },
+    {
+      "canonical_name": "ACT45B-Z01",
+      "entity_type": "Entity",
+      "aliases": [],
+      "source_document": "BOM_4077H02V00_4079H02V02",
+      "source_chunk": "a9340178-1aad-b3a6-c1cc-b45ce6497c24",
+      "unverified": true
+    },
+    {
+      "canonical_name": "Display MBR Touch Interface",
+      "entity_type": "Interface",
+      "aliases": [
+        "LEDK Display MBR Touch Interface"
+      ],
+      "source_document": "8638904079 H02V02 Sch 4079H02V02",
+      "source_chunk": "5dc36f75-7680-fbf1-0284-50a06efb61a1",
+      "unverified": true
+    },
+    {
+      "canonical_name": "LCD Interface",
+      "entity_type": "Interface",
+      "aliases": [],
+      "source_document": "Cr120 L562D200326",
+      "source_chunk": "25e22b4f-8626-4ac2-f3bb-64a6628e7547",
+      "unverified": true
+    },
+    {
+      "canonical_name": "ETM Connector",
+      "entity_type": "Connector",
+      "aliases": [],
+      "source_document": "8638904079 H02V02 Sch 4079H02V02",
+      "source_chunk": "5dc36f75-7680-fbf1-0284-50a06efb61a1",
+      "unverified": true
+    },
+    {
+      "canonical_name": "Gold Cap Circuit Debug/Programming Connector",
+      "entity_type": "Connector",
+      "aliases": [],
+      "source_document": "8638904079 H02V02 Sch 4079H02V02",
+      "source_chunk": "5dc36f75-7680-fbf1-0284-50a06efb61a1",
+      "unverified": true
+    },
+    {
+      "canonical_name": "FTSH-110",
+      "entity_type": "Requirement",
+      "aliases": [],
+      "source_document": "8638904079 H02V02 Sch 4079H02V02",
+      "source_chunk": "d3152816-f2e8-50a2-1a66-eb38eaa9cfac",
+      "unverified": true
+    },
+    {
+      "canonical_name": "Touch flex foil",
+      "entity_type": "Requirement",
+      "aliases": [],
+      "source_document": "Quality System Template",
+      "source_chunk": "5b2933c6-3ba9-e022-fc6d-3892d3d9aa2d",
+      "unverified": true
+    },
+    {
+      "canonical_name": "Newuc26032020 Project",
+      "entity_type": "Project",
+      "aliases": [],
+      "source_document": "Cr120 L562D200326",
+      "source_chunk": "aeaca702-661b-a105-94b3-77138e46315f",
+      "unverified": true
+    },
+    {
+      "canonical_name": "Abstract project",
+      "entity_type": "Project",
+      "aliases": [],
+      "source_document": "Ngc Lowcontrol Heating",
+      "source_chunk": "cea05155-45cf-24c3-c237-bcae1a8490b3",
+      "unverified": true
+    },
+    {
+      "canonical_name": "MCU Package",
+      "entity_type": "Module",
+      "aliases": [],
+      "source_document": "Cr120 L562D200326",
+      "source_chunk": "514a6e52-bb7a-da5c-1d7a-7d981aa12b16",
+      "unverified": true
+    },
+    {
+      "canonical_name": "Firmware Package",
+      "entity_type": "Module",
+      "aliases": [],
+      "source_document": "Cr120 L562D200326",
+      "source_chunk": "4af78624-c2a4-ec79-39a8-d6ea4a434bf2",
+      "unverified": true
+    },
+    {
+      "canonical_name": "I/O function",
+      "entity_type": "Function",
+      "aliases": [],
+      "source_document": "Cr120 L562D200326",
+      "source_chunk": "e6c9eda3-805b-34ea-9482-2957b8feb843",
+      "unverified": true
+    },
+    {
+      "canonical_name": "RX Alternate Function",
+      "entity_type": "Function",
+      "aliases": [
+        "TX Alternate Function",
+        "D4 Alternate Function",
+        "D5 Alternate Function",
+        "D6 Alternate Function",
+        "D7 Alternate Function",
+        "D8 Alternate Function",
+        "D9 Alternate Function",
+        "D10 Alternate Function",
+        "D11 Alternate Function",
+        "D12 Alternate Function",
+        "D13 Alternate Function",
+        "D14 Alternate Function",
+        "D15 Alternate Function",
+        "A18 Alternate Function",
+        "D0 Alternate Function",
+        "D1 Alternate Function",
+        "D2 Alternate Function",
+        "D3 Alternate Function",
+        "NOE Alternate Function",
+        "NWE Alternate Function",
+        "NE1 Alternate Function",
+        "SCL Alternate Function",
+        "Alternate Function",
+        "SDA Alternate Function",
+        "IO3 Alternate Function",
+        "IO2 Alternate Function",
+        "IO1 Alternate Function",
+        "IO0 Alternate Function",
+        "CLK Alternate Function",
+        "NCS Alternate Function",
+        "NSS Alternate Function",
+        "SCK Alternate Function",
+        "MISO Alternate Function",
+        "MOSI Alternate Function",
+        "CH4 Alternate Function"
+      ],
+      "source_document": "Cr120 L562D200326",
+      "source_chunk": "01720b2e-1b9f-5352-cc08-76d76e99af24",
+      "unverified": true
+    },
+    {
+      "canonical_name": "I2C Speed Mode Standard",
+      "entity_type": "Standard",
+      "aliases": [],
+      "source_document": "Cr120 L562D200326",
+      "source_chunk": "95fb9dd9-1286-15e0-b388-1503ed82e3a8",
+      "unverified": true
+    },
+    {
+      "canonical_name": "IEC 60335\u22121:2002",
+      "entity_type": "Standard",
+      "aliases": [],
+      "source_document": "Quality System Template",
+      "source_chunk": "dd21ebb7-b5f4-d90e-ab28-3c832a4f4643",
+      "unverified": true
+    },
+    {
+      "canonical_name": "Slave Feature",
+      "entity_type": "Feature",
+      "aliases": [],
+      "source_document": "Cr120 L562D200326",
+      "source_chunk": "95fb9dd9-1286-15e0-b388-1503ed82e3a8",
+      "unverified": true
+    },
+    {
+      "canonical_name": "Privilege RTC Feature",
+      "entity_type": "Feature",
+      "aliases": [],
+      "source_document": "Cr120 L562D200326",
+      "source_chunk": "74cb7533-a8c2-c65f-1ae4-0e5743ba5dce",
+      "unverified": true
+    },
+    {
+      "canonical_name": "IP Pin Signal GPIO",
+      "entity_type": "GPIO",
+      "aliases": [],
+      "source_document": "Cr120 L562D200326",
+      "source_chunk": "01720b2e-1b9f-5352-cc08-76d76e99af24",
+      "unverified": true
+    },
+    {
+      "canonical_name": "DMA service",
+      "entity_type": "Service",
+      "aliases": [],
+      "source_document": "Cr120 L562D200326",
+      "source_chunk": "14724b10-1b42-953d-b036-5b87c14f5533",
+      "unverified": true
+    },
+    {
+      "canonical_name": "System service",
+      "entity_type": "Service",
+      "aliases": [],
+      "source_document": "Cr120 L562D200326",
+      "source_chunk": "ed9559b8-212d-d18b-72bf-03c91957cbdd",
+      "unverified": true
+    },
+    {
+      "canonical_name": "Use the System Diagnostics and built-in test self-test",
+      "entity_type": "System",
+      "aliases": [
+        "BIST"
+      ],
+      "source_document": "CR120",
+      "source_chunk": "feda6f9b-7aa7-0d0c-81b3-64b46ec78baf",
+      "unverified": true
+    },
+    {
+      "canonical_name": "Energy Management System",
+      "entity_type": "System",
+      "aliases": [],
+      "source_document": "Quality System Template",
+      "source_chunk": "749cb7a4-6c2c-253a-8eaa-7df4d503a7dd",
+      "unverified": true
+    },
+    {
+      "canonical_name": "In Circuit Test",
+      "entity_type": "TestCase",
+      "aliases": [],
+      "source_document": "CR120",
+      "source_chunk": "2ff23ddf-ba40-138b-a1d9-b44ae9df852b",
+      "unverified": true
+    },
+    {
+      "canonical_name": "Conducted disturbance immunity test",
+      "entity_type": "TestCase",
+      "aliases": [
+        "N61000-4-6"
+      ],
+      "source_document": "Quality System Template",
+      "source_chunk": "2b5b9067-db5d-f0c2-02c7-71c67a9367f3",
+      "unverified": true
+    },
+    {
+      "canonical_name": "EMS Bus",
+      "entity_type": "CommunicationBus",
+      "aliases": [],
+      "source_document": "CR120",
+      "source_chunk": "c7aaea94-81d7-8585-516b-cc105c0d3cb7",
+      "unverified": true
+    },
+    {
+      "canonical_name": "I2C Bus",
+      "entity_type": "CommunicationBus",
+      "aliases": [],
+      "source_document": "CR120",
+      "source_chunk": "25a473f3-0957-5c7b-ae31-b046df9e86c8",
+      "unverified": true
+    },
+    {
+      "canonical_name": "NSC product",
+      "entity_type": "Product",
+      "aliases": [
+        "NSC-Low product"
+      ],
+      "source_document": "CR120",
+      "source_chunk": "6e9819eb-c065-ed27-d88f-8167efbf85f2",
+      "unverified": true
+    },
+    {
+      "canonical_name": "TT product",
+      "entity_type": "Product",
+      "aliases": [],
+      "source_document": "Quality System Template",
+      "source_chunk": "65daa9fc-8059-d329-0fb3-b26f3fbf259f",
+      "unverified": true
+    },
+    {
+      "canonical_name": "EMS specification",
+      "entity_type": "Document",
+      "aliases": [
+        "UI specification"
+      ],
+      "source_document": "CR120",
+      "source_chunk": "9d1791b2-4e8b-9e87-adce-796c2d108730",
+      "unverified": true
+    },
+    {
+      "canonical_name": "Display Specification",
+      "entity_type": "Document",
+      "aliases": [],
+      "source_document": "CR120",
+      "source_chunk": "a23fd7c5-29c7-3978-d56c-441ad002b43e",
+      "unverified": true
+    },
+    {
+      "canonical_name": "SPI protocol",
+      "entity_type": "Protocol",
+      "aliases": [],
+      "source_document": "CR120",
+      "source_chunk": "30aa0d99-e374-13c0-1ea1-f89122d9edb2",
+      "unverified": true
+    },
+    {
+      "canonical_name": "RGB Colours",
+      "entity_type": "Display",
+      "aliases": [],
+      "source_document": "CR120",
+      "source_chunk": "a23fd7c5-29c7-3978-d56c-441ad002b43e",
+      "unverified": true
+    },
+    {
+      "canonical_name": "LCD display",
+      "entity_type": "Display",
+      "aliases": [],
+      "source_document": "Quality System Template",
+      "source_chunk": "5b2933c6-3ba9-e022-fc6d-3892d3d9aa2d",
+      "unverified": true
+    },
+    {
+      "canonical_name": "LCD driver",
+      "entity_type": "FirmwareModule",
+      "aliases": [],
+      "source_document": "CR120",
+      "source_chunk": "e065ad45-8889-58d9-8431-fdb4471d38eb",
+      "unverified": true
+    },
+    {
+      "canonical_name": "With bootloader",
+      "entity_type": "FirmwareModule",
+      "aliases": [],
+      "source_document": "Quality System Template",
+      "source_chunk": "a8589bb1-c51d-a008-ea6c-f9c3f743d578",
+      "unverified": true
+    },
+    {
+      "canonical_name": "Cost reduced version",
+      "entity_type": "Version",
+      "aliases": [
+        "HMI700"
+      ],
+      "source_document": "Quality System Template",
+      "source_chunk": "5b2933c6-3ba9-e022-fc6d-3892d3d9aa2d",
+      "unverified": true
+    },
+    {
+      "canonical_name": "Initial version",
+      "entity_type": "Version",
+      "aliases": [],
+      "source_document": "Quality System Template",
+      "source_chunk": "05e1ae9a-c68c-f9f5-c8c1-ab52772d7987",
+      "unverified": true
+    }
+  ],
+  "unverified_candidate_relationships": [
+    {
+      "subject": "ARM Cortex-M4 MCU",
+      "relationship": "DESCRIBED_IN",
+      "object": "26c7e894-e5a2-8897-2fba-eda1f6c72962",
+      "source_document": "BOM_4077H02V00_4079H02V02",
+      "source_chunk": "a9340178-1aad-b3a6-c1cc-b45ce6497c24",
+      "confidence": 0.9,
+      "unverified": true
+    },
+    {
+      "subject": "Kbit Serial I2C Bus EEPROM",
+      "relationship": "DESCRIBED_IN",
+      "object": "26c7e894-e5a2-8897-2fba-eda1f6c72962",
+      "source_document": "BOM_4077H02V00_4079H02V02",
+      "source_chunk": "a9340178-1aad-b3a6-c1cc-b45ce6497c24",
+      "confidence": 0.9,
+      "unverified": true
+    },
+    {
+      "subject": "RT800",
+      "relationship": "RELATED_TO",
+      "object": "JUPX CR120 STM32 W/O SENSOR",
+      "source_document": "Quality System Template",
+      "source_chunk": "749cb7a4-6c2c-253a-8eaa-7df4d503a7dd",
+      "confidence": 0.4,
+      "unverified": true
+    },
+    {
+      "subject": "RT800",
+      "relationship": "RELATED_TO",
+      "object": "CY8CMBR3110-SX2I",
+      "source_document": "Rt800 Cr120 Blockdiag D230517",
+      "source_chunk": "5f65a26c-cee6-0624-3330-947d507d8a82",
+      "confidence": 0.4,
+      "unverified": true
+    },
+    {
+      "subject": "STM32L496VG",
+      "relationship": "HAS_PROPERTY",
+      "object": "V Flash Memory",
+      "source_document": "Rt800 Cr120 Blockdiag D230517",
+      "source_chunk": "5f65a26c-cee6-0624-3330-947d507d8a82",
+      "confidence": 0.6,
+      "unverified": true
+    },
+    {
+      "subject": "TIM15",
+      "relationship": "HAS_PROPERTY",
+      "object": "TIM16",
+      "source_document": "Cr120 L562D200326",
+      "source_chunk": "a07c6a05-00c5-f9eb-9fe3-ac512f7e9977",
+      "confidence": 0.6,
+      "unverified": true
+    },
+    {
+      "subject": "CY8CMBR3110-SX2I",
+      "relationship": "HAS_SIGNAL",
+      "object": "SH16",
+      "source_document": "8638904079 H02V02 Sch 4079H02V02",
+      "source_chunk": "3e54de46-6f4e-198b-d075-76888ee4d2b0",
+      "confidence": 0.7,
+      "unverified": true
+    },
+    {
+      "subject": "SH16",
+      "relationship": "HAS_SIGNAL",
+      "object": "CS315",
+      "source_document": "8638904079 H02V02 Sch 4079H02V02",
+      "source_chunk": "3e54de46-6f4e-198b-d075-76888ee4d2b0",
+      "confidence": 0.7,
+      "unverified": true
+    },
+    {
+      "subject": "Configure Memory",
+      "relationship": "USES",
+      "object": "Lock MPCBB memory",
+      "source_document": "Cr120 L562D200326",
+      "source_chunk": "0426f6c2-7086-7d0d-bee6-2ad3548f7f72",
+      "confidence": 0.473,
+      "unverified": true
+    },
+    {
+      "subject": "It",
+      "relationship": "USES",
+      "object": "I2C interface",
+      "source_document": "CR120",
+      "source_chunk": "3fae11eb-e338-96fa-aee1-3171a4b9f36d",
+      "confidence": 0.598,
+      "unverified": true
+    },
+    {
+      "subject": "TIM15",
+      "relationship": "HAS_STATE",
+      "object": "TIM16",
+      "source_document": "Cr120 L562D200326",
+      "source_chunk": "86bcbb58-20d8-b68b-03a9-bd7547846d2b",
+      "confidence": 0.6,
+      "unverified": true
+    },
+    {
+      "subject": "TIM16",
+      "relationship": "HAS_STATE",
+      "object": "TIM17",
+      "source_document": "Cr120 L562D200326",
+      "source_chunk": "86bcbb58-20d8-b68b-03a9-bd7547846d2b",
+      "confidence": 0.6,
+      "unverified": true
+    },
+    {
+      "subject": "Real Time Clock",
+      "relationship": "REFERENCES",
+      "object": "JUPX CR120 STM32 W/O SENSOR",
+      "source_document": "Pflichtenheft",
+      "source_chunk": "64a4b724-d1d3-be9d-c970-72c6080d2e07",
+      "confidence": 0.4,
+      "unverified": true
+    },
+    {
+      "subject": "Display Specification",
+      "relationship": "REFERENCES",
+      "object": "RGB Colours",
+      "source_document": "CR120",
+      "source_chunk": "a23fd7c5-29c7-3978-d56c-441ad002b43e",
+      "confidence": 0.4,
+      "unverified": true
+    },
+    {
+      "subject": "Real Time Clock",
+      "relationship": "DEFINED_BY",
+      "object": "JUPX CR120 STM32 W/O SENSOR",
+      "source_document": "Pflichtenheft",
+      "source_chunk": "1f5e3537-fe20-2bff-abab-5e269458c6e9",
+      "confidence": 0.44999999999999996,
+      "unverified": true
+    },
+    {
+      "subject": "EMS Bus",
+      "relationship": "COMMUNICATES_WITH",
+      "object": "EMS specification",
+      "source_document": "CR120",
+      "source_chunk": "9d1791b2-4e8b-9e87-adce-796c2d108730",
+      "confidence": 0.47,
+      "unverified": true
+    },
+    {
+      "subject": "DFN package",
+      "relationship": "HAS_PART",
+      "object": "HDC2080 device",
+      "source_document": "CR120",
+      "source_chunk": "3fae11eb-e338-96fa-aee1-3171a4b9f36d",
+      "confidence": 0.531,
+      "unverified": true
+    },
+    {
+      "subject": "EMS2 Fossil system",
+      "relationship": "SUPERSEDES",
+      "object": "DT247",
+      "source_document": "Pflichtenheft",
+      "source_chunk": "5f06dc03-ccf0-c9b9-028b-b9664875839f",
+      "confidence": 0.5499999999999999,
+      "unverified": true
+    },
+    {
+      "subject": "4e32505d-38c8-f214-0df4-9a1edaf22286",
+      "relationship": "SUPERSEDES",
+      "object": "b9f1c074-d594-45b8-ec31-b14a36b2f93e",
+      "source_document": "Pflichtenheft",
+      "source_chunk": null,
+      "confidence": 0.9,
+      "unverified": true
+    },
+    {
+      "subject": "If in the local controller there",
+      "relationship": "REQUIRES",
+      "object": "Hybrid",
+      "source_document": "Pflichtenheft",
+      "source_chunk": "cf171e08-054b-bd04-36ae-c8509cf0317c",
+      "confidence": 0.498,
+      "unverified": true
+    },
+    {
+      "subject": "Hybrid system",
+      "relationship": "REQUIRES",
+      "object": "Hybrid",
+      "source_document": "Pflichtenheft",
+      "source_chunk": "cf171e08-054b-bd04-36ae-c8509cf0317c",
+      "confidence": 0.5459999999999999,
+      "unverified": true
+    },
+    {
+      "subject": "Appliance Control Unit",
+      "relationship": "TESTED_BY",
+      "object": "JUPX CR120 STM32 W/O SENSOR",
+      "source_document": "Pflichtenheft",
+      "source_chunk": "ac63854b-bf93-5383-bae1-6eac714c22b8",
+      "confidence": 0.53,
+      "unverified": true
+    },
+    {
+      "subject": "DT46",
+      "relationship": "CONNECTED_TO",
+      "object": "on/off",
+      "source_document": "Pflichtenheft",
+      "source_chunk": "e026eb96-eab7-036b-b299-f37358d020eb",
+      "confidence": 0.7,
+      "unverified": true
+    },
+    {
+      "subject": "Combi",
+      "relationship": "CONNECTED_TO",
+      "object": "level",
+      "source_document": "Pflichtenheft",
+      "source_chunk": "38724c49-64cb-75d4-c4b1-02ac1a5bdc38",
+      "confidence": 0.492,
+      "unverified": true
+    },
+    {
+      "subject": "HMI800",
+      "relationship": "COMPLIES_WITH",
+      "object": "reset clock program",
+      "source_document": "Pflichtenheft",
+      "source_chunk": "9f7a3e91-dead-2cb6-a44a-a257d882d04d",
+      "confidence": 0.4,
+      "unverified": true
+    },
+    {
+      "subject": "Error Database",
+      "relationship": "COMPLIES_WITH",
+      "object": "SW function",
+      "source_document": "Pflichtenheft",
+      "source_chunk": "17e61835-cb07-ba47-42ed-b4b09d5165a2",
+      "confidence": 0.442,
+      "unverified": true
+    },
+    {
+      "subject": "type of boiler",
+      "relationship": "PART_OF",
+      "object": "type",
+      "source_document": "Pflichtenheft",
+      "source_chunk": "4b3457f7-1334-ad72-6273-76a134c20ba9",
+      "confidence": 0.614,
+      "unverified": true
+    },
+    {
+      "subject": "controller",
+      "relationship": "USES_INTERFACE",
+      "object": "external touch controller",
+      "source_document": "Pflichtenheft",
+      "source_chunk": "5fd18b13-2f75-1d0e-4567-c7fd9310cff0",
+      "confidence": 0.75,
+      "unverified": true
+    },
+    {
+      "subject": "anonymous requirement 1",
+      "relationship": "DEFINES",
+      "object": "SW function",
+      "source_document": "Pflichtenheft",
+      "source_chunk": "80fc57e7-d577-62df-75ca-dfe1d1c55466",
+      "confidence": 0.85,
+      "unverified": true
+    },
+    {
+      "subject": "NGCLOWRF-276 - Boost function",
+      "relationship": "DEFINES",
+      "object": "Boost function",
+      "source_document": "Sheet1",
+      "source_chunk": "d8018efc-c7c3-9818-3334-84d4b4d97aa5",
+      "confidence": 0.85,
+      "unverified": true
+    }
+  ],
+  "instructions": "This is an UNLABELLED candidate sample. Human annotators must inspect source documents to verify ground truth before moving items into golden datasets."
+}

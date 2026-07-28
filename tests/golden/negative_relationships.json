@@ -1,0 +1,62 @@
+[
+  {
+    "subject": "Kbit Serial I2C Bus EEPROM",
+    "relationship": "USES_PROTOCOL",
+    "object": "EMS",
+    "expected": false
+  },
+  {
+    "subject": "ARM Cortex-M4 MCU",
+    "relationship": "REQUIRES",
+    "object": "CapSense Express Controller",
+    "expected": false
+  },
+  {
+    "subject": "Temperature Sensor",
+    "relationship": "DEFINES",
+    "object": "Boost function",
+    "expected": false
+  },
+  {
+    "subject": "STM32L496VG",
+    "relationship": "SUPERSEDES",
+    "object": "CY8CMBR3110-SX2I",
+    "expected": false
+  },
+  {
+    "subject": "NGCLOWRF-276 - Boost function",
+    "relationship": "USES_INTERFACE",
+    "object": "I2C",
+    "expected": false
+  },
+  {
+    "subject": "ACT45B-Z01",
+    "relationship": "HAS_SIGNAL",
+    "object": "Small Signal",
+    "expected": false
+  },
+  {
+    "subject": "Solar module",
+    "relationship": "SUPERSEDES",
+    "object": "Hybrid Manager Module",
+    "expected": false
+  },
+  {
+    "subject": "LM2903",
+    "relationship": "COMPLIES_WITH",
+    "object": "ISO26262",
+    "expected": false
+  },
+  {
+    "subject": "RT800",
+    "relationship": "DEFINES",
+    "object": "Support Daily Heat-up function",
+    "expected": false
+  },
+  {
+    "subject": "Party controller",
+    "relationship": "HAS_STATE",
+    "object": "SECURED",
+    "expected": false
+  }
+]

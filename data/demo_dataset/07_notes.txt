@@ -1,0 +1,2 @@
+Calibration drift at cold start needs a note for the supplier meeting.
+Remember to ask about lead times and packaging.

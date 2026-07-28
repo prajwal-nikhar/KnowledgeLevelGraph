@@ -1,0 +1,62 @@
+[
+  {
+    "entity_a": "I2C",
+    "entity_b": "I²C",
+    "expected_decision": "SHOULD_RESOLVE_SAME",
+    "notes": "Character variant alias"
+  },
+  {
+    "entity_a": "NGC Low Controller",
+    "entity_b": "NGCLow Controller",
+    "expected_decision": "SHOULD_RESOLVE_SAME",
+    "notes": "Space variant alias"
+  },
+  {
+    "entity_a": "HRS001",
+    "entity_b": "HRS002",
+    "expected_decision": "SHOULD_REMAIN_DIFFERENT",
+    "notes": "Distinct component models"
+  },
+  {
+    "entity_a": "STM32L496",
+    "entity_b": "STM32L562",
+    "expected_decision": "SHOULD_REMAIN_DIFFERENT",
+    "notes": "Distinct MCU families"
+  },
+  {
+    "entity_a": "MX25R6435F",
+    "entity_b": "MX25R6433F",
+    "expected_decision": "SHOULD_REMAIN_DIFFERENT",
+    "notes": "Distinct flash part numbers"
+  },
+  {
+    "entity_a": "NGCLOWRF-276 - Boost function",
+    "entity_b": "Boost function",
+    "expected_decision": "SHOULD_REMAIN_DIFFERENT",
+    "notes": "Requirement vs Function entity"
+  },
+  {
+    "entity_a": "ACT45B-Z01",
+    "entity_b": "ACT45B-510-2P",
+    "expected_decision": "SHOULD_REMAIN_DIFFERENT",
+    "notes": "Distinct inductor models"
+  },
+  {
+    "entity_a": "Installer Features - Installer Features",
+    "entity_b": "Installer Feature",
+    "expected_decision": "SHOULD_REMAIN_DIFFERENT",
+    "notes": "Requirement vs Feature entity"
+  },
+  {
+    "entity_a": "End User Features - End User Features",
+    "entity_b": "End User Feature",
+    "expected_decision": "SHOULD_REMAIN_DIFFERENT",
+    "notes": "Requirement vs Feature entity"
+  },
+  {
+    "entity_a": "NGCLOWRF-4005 - Solar module configuration Reset",
+    "entity_b": "Solar module",
+    "expected_decision": "SHOULD_REMAIN_DIFFERENT",
+    "notes": "Requirement vs Component entity"
+  }
+]

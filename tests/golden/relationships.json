@@ -1,0 +1,74 @@
+[
+  {
+    "subject": "NGCLOWRF-276 - Boost function",
+    "relationship": "DEFINES",
+    "object": "Boost function",
+    "expected": true
+  },
+  {
+    "subject": "NGCLOWRF-258 - Support Daily Heat-up function",
+    "relationship": "DEFINES",
+    "object": "Support Daily Heat-up function",
+    "expected": true
+  },
+  {
+    "subject": "Installer Features - Installer Features",
+    "relationship": "REQUIRES",
+    "object": "Installer Feature",
+    "expected": true
+  },
+  {
+    "subject": "End User Features - End User Features",
+    "relationship": "REQUIRES",
+    "object": "End User Feature",
+    "expected": true
+  },
+  {
+    "subject": "NGCLOWRF-490 - System info - System components",
+    "relationship": "REQUIRES",
+    "object": "System component",
+    "expected": true
+  },
+  {
+    "subject": "NGCLOWRF-4005 - Solar module configuration Reset",
+    "relationship": "REQUIRES",
+    "object": "Solar module",
+    "expected": true
+  },
+  {
+    "subject": "NGCLOWRF-4670 - Solar module: allow installation after first setup",
+    "relationship": "REQUIRES",
+    "object": "Solar module",
+    "expected": true
+  },
+  {
+    "subject": "NGCLOWRF-6368 - Trigger actuator test for hydraulic pump connected to the Hybrid Manager Module",
+    "relationship": "REQUIRES",
+    "object": "Hybrid Manager Module",
+    "expected": true
+  },
+  {
+    "subject": "NGCLOWRF-10945 - 3rd party controller update for system Boss",
+    "relationship": "REQUIRES",
+    "object": "Party controller",
+    "expected": true
+  },
+  {
+    "subject": "NGCLOWRF-11551 - Reset for Time of Use Tariff feature",
+    "relationship": "REQUIRES",
+    "object": "Use Tariff feature",
+    "expected": true
+  },
+  {
+    "subject": "NGCLOWRF-8197 - HMI has to provide possibility to set if a 3rd party controller (on/off) is in the system",
+    "relationship": "REQUIRES",
+    "object": "Party controller",
+    "expected": true
+  },
+  {
+    "subject": "ACT45B-Z01",
+    "relationship": "RELATED_TO",
+    "object": "ACT45B-510-2P",
+    "expected": true
+  }
+]

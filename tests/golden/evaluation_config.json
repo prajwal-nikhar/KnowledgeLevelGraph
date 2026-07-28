@@ -1,0 +1,5 @@
+{
+  "strict_id_matching": true,
+  "allow_alias_matching": true,
+  "min_confidence": 0.0
+}

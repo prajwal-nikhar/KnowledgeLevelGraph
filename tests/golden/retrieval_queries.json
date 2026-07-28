@@ -1,0 +1,214 @@
+{
+  "description": "Golden dataset for retrieval evaluation across Vector, Graph, and Hybrid modes",
+  "version": "1.0",
+  "queries": [
+    {
+      "query_id": "Q01",
+      "question": "What information is available for RT800?",
+      "query_type": "ENTITY-CENTRIC",
+      "expected_entities": ["RT800"],
+      "expected_relationships": [
+        ["RT800", "DESCRIBED_IN", "BOM_4077H02V00_4079H02V02"]
+      ],
+      "expected_documents": ["26c7e894-e5a2-8897-2fba-eda1f6c72962", "811d7f82-5dd0-be4a-adc0-08987dd2099e"],
+      "expected_chunks": [],
+      "notes": "Entity-centric lookup for RT800 system controller."
+    },
+    {
+      "query_id": "Q02",
+      "question": "Which component is related to CY8CMBR3110-SX2I?",
+      "query_type": "RELATIONSHIP",
+      "expected_entities": ["CY8CMBR3110-SX2I", "RT800"],
+      "expected_relationships": [
+        ["RT800", "RELATED_TO", "CY8CMBR3110-SX2I"]
+      ],
+      "expected_documents": ["811d7f82-5dd0-be4a-adc0-08987dd2099e"],
+      "expected_chunks": [],
+      "notes": "Touch controller chip relationship query."
+    },
+    {
+      "query_id": "Q03",
+      "question": "What components are listed in the BOM_4077H02V00_4079H02V02 document?",
+      "query_type": "CROSS-DOCUMENT",
+      "expected_entities": ["ACT45B-Z01", "ACT45B-510-2P", "TL002"],
+      "expected_relationships": [
+        ["ACT45B-Z01", "DESCRIBED_IN", "BOM_4077H02V00_4079H02V02"]
+      ],
+      "expected_documents": ["26c7e894-e5a2-8897-2fba-eda1f6c72962"],
+      "expected_chunks": [],
+      "notes": "BOM component inventory lookup."
+    },
+    {
+      "query_id": "Q04",
+      "question": "What changed between the two requirement revisions b9f1c074-d594-45b8-ec31-b14a36b2f93e and 4e32505d-38c8-f214-0df4-9a1edaf22286?",
+      "query_type": "VERSION_HISTORY",
+      "expected_entities": ["Pflichtenheft"],
+      "expected_relationships": [],
+      "expected_documents": ["b9f1c074-d594-45b8-ec31-b14a36b2f93e", "4e32505d-38c8-f214-0df4-9a1edaf22286"],
+      "expected_chunks": [],
+      "notes": "Version comparison query for software specification documents."
+    },
+    {
+      "query_id": "Q05",
+      "question": "Which requirement specifies the boost function?",
+      "query_type": "REQUIREMENT_TRACEABILITY",
+      "expected_entities": ["Boost function", "NGCLOWRF-276"],
+      "expected_relationships": [],
+      "expected_documents": ["2bc20f1f-c933-3286-4480-48c3c7138596"],
+      "expected_chunks": [],
+      "notes": "Requirement traceability for heating control boost function."
+    },
+    {
+      "query_id": "Q06",
+      "question": "What is the function of LM2903?",
+      "query_type": "FACTUAL",
+      "expected_entities": ["LM2903"],
+      "expected_relationships": [],
+      "expected_documents": ["26c7e894-e5a2-8897-2fba-eda1f6c72962"],
+      "expected_chunks": [],
+      "notes": "Dual comparator component lookup."
+    },
+    {
+      "query_id": "Q07",
+      "question": "What details exist for the CR120 software specification?",
+      "query_type": "ENTITY-CENTRIC",
+      "expected_entities": ["CR120"],
+      "expected_relationships": [],
+      "expected_documents": ["33131ac1-97ee-fda9-da39-19144bf07ab9", "3c683d19-b836-7800-f7dd-a51177a68774"],
+      "expected_chunks": [],
+      "notes": "System specification lookup for CR120."
+    },
+    {
+      "query_id": "Q08",
+      "question": "Which component is associated with ACT45B-510-2P?",
+      "query_type": "RELATIONSHIP",
+      "expected_entities": ["ACT45B-510-2P", "ACT45B-Z01"],
+      "expected_relationships": [
+        ["ACT45B-510-2P", "RELATED_TO", "ACT45B-Z01"]
+      ],
+      "expected_documents": ["26c7e894-e5a2-8897-2fba-eda1f6c72962"],
+      "expected_chunks": [],
+      "notes": "Choke component variant relationship query."
+    },
+    {
+      "query_id": "Q09",
+      "question": "Where is the touch flex foil mentioned?",
+      "query_type": "CROSS-DOCUMENT",
+      "expected_entities": ["Touch flex foil"],
+      "expected_relationships": [],
+      "expected_documents": ["20fe6700-1e3f-6318-966a-e1b2e966aabb"],
+      "expected_chunks": [],
+      "notes": "Touch flex foil component location."
+    },
+    {
+      "query_id": "Q10",
+      "question": "Which requirement governs error storing and handling?",
+      "query_type": "REQUIREMENT_TRACEABILITY",
+      "expected_entities": ["NGCLOWRF-489"],
+      "expected_relationships": [],
+      "expected_documents": ["2bc20f1f-c933-3286-4480-48c3c7138596"],
+      "expected_chunks": [],
+      "notes": "Requirement traceability for error storing handling."
+    },
+    {
+      "query_id": "Q11",
+      "question": "What diode components exist in schematic 8638904079?",
+      "query_type": "FACTUAL",
+      "expected_entities": ["DB14"],
+      "expected_relationships": [],
+      "expected_documents": ["ec626a84-afca-a1a7-1de2-ab9e998c65c7"],
+      "expected_chunks": [],
+      "notes": "Hardware schematic diode bridge lookup."
+    },
+    {
+      "query_id": "Q12",
+      "question": "What is the relationship between BC846B and transistor components?",
+      "query_type": "ENTITY-CENTRIC",
+      "expected_entities": ["BC846B"],
+      "expected_relationships": [],
+      "expected_documents": ["26c7e894-e5a2-8897-2fba-eda1f6c72962"],
+      "expected_chunks": [],
+      "notes": "BOM transistor component lookup."
+    },
+    {
+      "query_id": "Q13",
+      "question": "Which document contains GTZC timer configuration?",
+      "query_type": "CROSS-DOCUMENT",
+      "expected_entities": ["TIM16", "TIM17"],
+      "expected_relationships": [],
+      "expected_documents": ["3c683d19-b836-7800-f7dd-a51177a68774"],
+      "expected_chunks": [],
+      "notes": "Software timer configuration lookup."
+    },
+    {
+      "query_id": "Q14",
+      "question": "What precision regulator IC is used in the BOM?",
+      "query_type": "FACTUAL",
+      "expected_entities": ["TL431AQDBZRRB"],
+      "expected_relationships": [],
+      "expected_documents": ["26c7e894-e5a2-8897-2fba-eda1f6c72962"],
+      "expected_chunks": [],
+      "notes": "Shunt regulator IC lookup."
+    },
+    {
+      "query_id": "Q15",
+      "question": "What requirements apply to combi boilers?",
+      "query_type": "REQUIREMENT_TRACEABILITY",
+      "expected_entities": ["Combi"],
+      "expected_relationships": [],
+      "expected_documents": ["b9f1c074-d594-45b8-ec31-b14a36b2f93e"],
+      "expected_chunks": [],
+      "notes": "Combi boiler specification requirement lookup."
+    },
+    {
+      "query_id": "Q16",
+      "question": "Which version of Pflichtenheft is newer: version 011 or version 040?",
+      "query_type": "VERSION_HISTORY",
+      "expected_entities": ["Pflichtenheft"],
+      "expected_relationships": [],
+      "expected_documents": ["b9f1c074-d594-45b8-ec31-b14a36b2f93e", "4e32505d-38c8-f214-0df4-9a1edaf22286"],
+      "expected_chunks": [],
+      "notes": "Version comparison query between doc versions."
+    },
+    {
+      "query_id": "Q17",
+      "question": "What inductor component is DLW43SH510XK2K?",
+      "query_type": "FACTUAL",
+      "expected_entities": ["DLW43SH510XK2K"],
+      "expected_relationships": [],
+      "expected_documents": ["26c7e894-e5a2-8897-2fba-eda1f6c72962"],
+      "expected_chunks": [],
+      "notes": "SMD inductor component lookup."
+    },
+    {
+      "query_id": "Q18",
+      "question": "What components are referenced in Quality System Template?",
+      "query_type": "CROSS-DOCUMENT",
+      "expected_entities": ["Touch flex foil"],
+      "expected_relationships": [],
+      "expected_documents": ["20fe6700-1e3f-6318-966a-e1b2e966aabb"],
+      "expected_chunks": [],
+      "notes": "Document cross-reference lookup."
+    },
+    {
+      "query_id": "Q19",
+      "question": "What ferrite bead filters are used in the hardware BOM?",
+      "query_type": "FACTUAL",
+      "expected_entities": ["BLM11A102S", "BLM18AG102SH1"],
+      "expected_relationships": [],
+      "expected_documents": ["26c7e894-e5a2-8897-2fba-eda1f6c72962"],
+      "expected_chunks": [],
+      "notes": "Ferrite bead filter component lookup."
+    },
+    {
+      "query_id": "Q20",
+      "question": "What display controller is mentioned in hardware specifications?",
+      "query_type": "FACTUAL",
+      "expected_entities": ["ILI9488"],
+      "expected_relationships": [],
+      "expected_documents": ["20fe6700-1e3f-6318-966a-e1b2e966aabb"],
+      "expected_chunks": [],
+      "notes": "Display controller IC lookup."
+    }
+  ]
+}
