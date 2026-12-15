@@ -1,4 +1,4 @@
-# Engineering Knowledge Graph — document-agnostic, ontology-extensible
+# Engineering Knowledge Graph - document-agnostic, ontology-extensible
 
 Ingests arbitrary engineering documents (any product, project, platform,
 business unit) into a provenance-first knowledge graph, plus a hybrid
